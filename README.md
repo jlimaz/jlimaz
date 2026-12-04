@@ -1,6 +1,6 @@
 <a href="https://git.io/typing-svg">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Mona+sans&weight=500&size=25&duration=4500&pause=500&color=F0F6FC&width=435&lines=building+things+that+think.;josé+lima.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Mona+sans&weight=500&size=25&duration=4500&pause=500&color=A5D6FF&width=435&lines=building+things+that+think.;josé+lima.">
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=25&duration=4500&pause=500&color=1F2328&width=435&lines=building+things+that+think.;josé+lima.">
     <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=25&duration=4500&pause=500&color=1F2328&width=435&lines=building+things+that+think.;josé+lima." alt="building things that think."/>
   </picture>
