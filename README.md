@@ -25,8 +25,7 @@ def **main(skills):**
 def **learning(now):**
 
 [![Learning](https://skillicons.dev/icons?i=aws,tensorflow,pytorch)](https://skillicons.dev)
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=63b3ed&height=120&section=footer" alt="footer"/>
-
+<img width="100%" src="./footer-dither.svg" alt="footer"/>
 <!--
      why are you here? (feel free to use <3)
 -->
