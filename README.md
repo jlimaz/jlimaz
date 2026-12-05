@@ -20,11 +20,19 @@ jose = {
 
 def **main(skills):**
 
-[![My Skills](https://skillicons.dev/icons?i=py,ts,js,github,git,supabase,postgres,nodejs,next,react,express,fastapi,html,css,tailwind,figma,c,bash,linux)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,ts,js,c,pytorch,fastapi,nodejs,next,react,express,postgres,supabase,docker,tailwind,figma,bash,linux,git)](https://skillicons.dev)
+
+def **ai(stack):**
+
+![Claude](https://img.shields.io/badge/Claude-000?style=flat&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-000?style=flat&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000?style=flat&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_servers-000?style=flat)
+![RAG](https://img.shields.io/badge/RAG_%2B_vector_DBs-000?style=flat)
 
 def **learning(now):**
 
-[![Learning](https://skillicons.dev/icons?i=aws,tensorflow,pytorch)](https://skillicons.dev)
+[![Learning](https://skillicons.dev/icons?i=aws,kubernetes,rust)](https://skillicons.dev)
 
 <!--
      why are you here? (feel free to use <3)
